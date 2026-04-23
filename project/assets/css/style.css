@@ -1,0 +1,96 @@
+body {
+    background-color: gainsboro;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+.card {
+    background-color: white;
+    width: 900px;
+    height: 600px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    padding-top: 125px;
+
+}
+.form-wrapper {
+    /* background-color: aliceblue; */
+    background-color: white;
+    width: 300px;
+    height: 550px;
+    border-radius: 20px;
+    
+}
+
+.header {
+    margin-top: 40px;
+    margin-left: 30px;
+}
+.input-wrapper {
+    display: flex;
+    justify-content: space-between;
+}
+
+   .input {
+        margin-left: 30px;
+        border: none;
+        border-bottom: 2px solid black;
+        background: transparent;
+        outline: none;
+        width: 230px;
+     }
+     .button {
+        border-radius: 6px;
+        background-color: black;
+        color: white;
+     }
+     .ulwrapper {
+        display: flex;
+        flex-direction: column;
+    max-height: 300px;
+    overflow-y: auto;
+
+        
+     }
+     .listwrapper {
+        
+        border-radius: 8px;;
+        height: 30px; 
+          margin-left: 30px;
+        border: none;
+        border: 2px solid black;
+        background: transparent;
+        outline: none;
+        width: 255px;
+        display: flex;
+        align-items: center;
+        margin-bottom: 1px;
+        padding-left: 10px;
+        justify-content: space-between;
+
+     }
+     .listitem {
+        display: flex;
+         align-items: center;
+        margin-bottom: 0px;
+    }
+    .buttons {
+        padding-right: 5px;
+        
+    }
+
+    .done {
+    text-decoration: line-through;
+    color: green;
+}
+.form {
+    position: sticky;
+    top: 0;
+    background: white;
+}
+    
+
+
